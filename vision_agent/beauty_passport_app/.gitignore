@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+.pub/
+/build/
+.idea/
+.vscode/
+.metadata
+*.iml
+**/android/.gradle/
+**/ios/Pods/
