@@ -15,9 +15,9 @@ html {
 }
 
 body {
-  min-height: 100vh;
+  height: 100vh;
   margin: 0;
-  overflow-x: hidden;
+  overflow: hidden;
   background:
     linear-gradient(120deg, rgba(255, 255, 255, 0.035), transparent 30%),
     #050506;
@@ -76,6 +76,39 @@ input {
 .beauty-scroll::-webkit-scrollbar-track {
   background: rgba(255, 255, 255, 0.05);
   border-radius: 999px;
+}
+
+.beauty-scroll::-webkit-scrollbar-thumb {
+  background: rgba(246, 166, 184, 0.55);
+  border-radius: 999px;
+}
+
+.beauty-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(246, 166, 184, 0.75);
+}
+
+/* Right column scrollbar */
+.overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(97, 243, 255, 0.4) rgba(255, 255, 255, 0.05);
+}
+
+.overflow-y-auto::-webkit-scrollbar {
+  width: 6px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: rgba(97, 243, 255, 0.4);
+  border-radius: 3px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: rgba(97, 243, 255, 0.6);
 }
 
 .beauty-scroll::-webkit-scrollbar-thumb {

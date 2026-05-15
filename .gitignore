@@ -2,6 +2,11 @@ node_modules
 .next
 out
 dist
+backend/venv*
+backend/models
+backend/.runtime
+__pycache__
+.pytest_cache
 .env*
 !.env.example
 npm-debug.log*
@@ -9,3 +14,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 .DS_Store
+HairCLIP/
+.history/
+beauty_passport_appp/
